@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Real Wild Stories</title>
+    <link>https://iharriso.github.io/rws-feed-q7x4m2/</link>
+    <atom:link href="https://iharriso.github.io/rws-feed-q7x4m2/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A family podcast of real stories for curious kids. Each week we pick one big idea and chase down the most amazing stories about it, told in one big story or three short acts, with real recordings from history whenever they exist. We&#x27;ll guess, we&#x27;ll wonder, and we&#x27;ll find out what people know so far. Sources for every episode are in the show notes, so you can check for yourself.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 22 Dec 2026 05:20:22 +0000</lastBuildDate>
+    <image><url>https://iharriso.github.io/rws-feed-q7x4m2/cover.jpg</url><title>Real Wild Stories</title><link>https://iharriso.github.io/rws-feed-q7x4m2/</link></image>
+    <itunes:image href="https://iharriso.github.io/rws-feed-q7x4m2/cover.jpg"/>
+    <itunes:author>Real Wild Stories</itunes:author>
+    <itunes:subtitle>Wild animals. Daring people. Wacky history.</itunes:subtitle>
+    <itunes:summary>A family podcast of real stories for curious kids. Each week we pick one big idea and chase down the most amazing stories about it, told in one big story or three short acts, with real recordings from history whenever they exist. We&#x27;ll guess, we&#x27;ll wonder, and we&#x27;ll find out what people know so far. Sources for every episode are in the show notes, so you can check for yourself.</itunes:summary>
+    <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+
+  </channel>
+</rss>
