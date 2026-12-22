@@ -7,7 +7,7 @@
     <atom:link href="https://iharriso.github.io/rws-feed-q7x4m2/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A family podcast of real stories for curious kids. Each week we pick one big idea and chase down the most amazing stories about it, told in one big story or three short acts, with real recordings from history whenever they exist. We&#x27;ll guess, we&#x27;ll wonder, and we&#x27;ll find out what people know so far. Sources for every episode are in the show notes, so you can check for yourself.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:20:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:42:54 +0000</lastBuildDate>
     <image><url>https://iharriso.github.io/rws-feed-q7x4m2/cover.jpg</url><title>Real Wild Stories</title><link>https://iharriso.github.io/rws-feed-q7x4m2/</link></image>
     <itunes:image href="https://iharriso.github.io/rws-feed-q7x4m2/cover.jpg"/>
     <itunes:author>Real Wild Stories</itunes:author>
@@ -17,6 +17,101 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-
+    <item>
+      <title>The Blue Angels</title>
+      <itunes:title>The Blue Angels</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">real-wild-stories-001</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://iharriso.github.io/rws-feed-q7x4m2/audio/real-wild-stories-001-blue-angels.mp3" length="32862104" type="audio/mpeg"/>
+      <itunes:duration>2025</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>Jets that fly eighteen inches apart, a secret practice spot where only the alligators were watching, and a giant plane that used to take off with rockets. True stories of the U.S. Navy&#x27;s Blue Angels: how the team began in 1946, how a pilot becomes a Blue Angel, and the story of Fat Albert.</itunes:summary>
+      <description><![CDATA[<p>Jets that fly eighteen inches apart, a secret practice spot where only the alligators were watching, and a giant plane that used to take off with rockets. True stories of the U.S. Navy&#x27;s Blue Angels: how the team began in 1946, how a pilot becomes a Blue Angel, and the story of Fat Albert.</p><p><b>Chapters</b></p><ul><li>0:00:00 Welcome</li><li>0:00:29 Prologue</li><li>0:02:22 Act One: The Secret Swamp Team</li><li>0:09:31 Act Two: So You Want to Be a Blue Angel</li><li>0:22:29 Act Three: Fat Albert</li><li>0:29:28 Recap and Real or Made-Up?</li><li>0:31:40 Learn More</li><li>0:33:13 Goodbye</li></ul><p><b>Check it yourself</b></p>
+<p>Every fact in this episode is listed, with its sources, on the episode's sources page: <a href="https://iharriso.github.io/rws-feed-q7x4m2/sources/001-blue-angels.html">https://iharriso.github.io/rws-feed-q7x4m2/sources/001-blue-angels.html</a></p>
+<p>Good places to start:</p>
+<ul>
+<li>Blue Angels official site and FAQ: <a href="https://www.blueangels.navy.mil/">https://www.blueangels.navy.mil/</a></li>
+<li>Naval History and Heritage Command, "Blue Angels": <a href="https://www.history.navy.mil/browse-by-topic/communities/naval-aviation/notable-squadrons/blue-angels.html">https://www.history.navy.mil/browse-by-topic/communities/naval-aviation/notable-squadrons/blue-angels.html</a></li>
+<li>U.S. Navy history blog, "Birth of the Blues" (the alligators story): <a href="https://usnhistory.navylive.dodlive.mil/People/Article-View/article/2687086/birth-of-the-blues">https://usnhistory.navylive.dodlive.mil/People/Article-View/article/2687086/birth-of-the-blues</a></li>
+<li>NAVAIR, the new Fat Albert from the UK: <a href="https://www.navair.navy.mil/news/Blue-Angels-squadron-receives-new-C-130J/Tue-08042020-1506">https://www.navair.navy.mil/news/Blue-Angels-squadron-receives-new-C-130J/Tue-08042020-1506</a></li>
+<li>Snopes, the "Hand of God" picture is digital art: <a href="https://www.snopes.com/fact-check/blue-angels-hand-of-god/">https://www.snopes.com/fact-check/blue-angels-hand-of-god/</a></li>
+<li>Smithsonian, the Blue Angels Hornet on display at the Udvar-Hazy Center: <a href="https://airandspace.si.edu/collection-objects/mcdonnell-douglas-fa-18c-hornet/nasm_A20210113000">https://airandspace.si.edu/collection-objects/mcdonnell-douglas-fa-18c-hornet/nasm_A20210113000</a></li>
+<li>DVIDS, the Blue Angels and Thunderbirds "Super Delta" over Washington, D.C. (June 14, 2026): <a href="https://www.dvidshub.net/video/1010900/thunderbirds-blue-angels-fly-rare-super-delta-formation">https://www.dvidshub.net/video/1010900/thunderbirds-blue-angels-fly-rare-super-delta-formation</a></li>
+</ul>
+<p><b>How sure are we?</b></p>
+<p>No fact is ever 100% certain, but some have much better evidence than others.</p>
+<ul>
+<li><b>Strong evidence (two or more reliable sources):</b> most of this episode. Each claim and its sources are on the sources page linked above.</li>
+<li><b>One source:</b> the clouds clearing just in time at the first show, and the trophy the next day. Both come from one official Navy history article.</li>
+<li><b>Nobody's sure yet:</b></li>
+<li>Who first called the plane "Fat Albert", and when. The Navy's explanation is a 1970s cartoon character, but nobody recorded the moment.</li>
+<li>The exact year the diamond formation started. Sources say 1946 or 1947.</li>
+</ul>
+<p><b>Learn more</b></p>
+<ul>
+<li>Book: *Being a Blue Angel: Every Kid's Guide to the Blue Angels* by Mark I. Sutherland and Amy C. Sutherland</li>
+<li>National Naval Aviation Museum, Pensacola, Florida (free admission; Blue Angels practices are free to watch in season; check the schedule and base-access rules): <a href="https://navalaviationmuseum.org/blueangels/">https://navalaviationmuseum.org/blueangels/</a> . A retired Fat Albert is parked outdoors on the museum's Flight Line; check visitor access before you go.</li>
+<li>Smithsonian's Steven F. Udvar-Hazy Center, Chantilly, Virginia (a Blue Angels F/A-18C Hornet is on display): <a href="https://airandspace.si.edu/udvar-hazy-center">https://airandspace.si.edu/udvar-hazy-center</a></li>
+</ul>
+<p><b>Credits</b></p>
+<ul>
+<li>Music: original theme and music beds composed for *Real Wild Stories*.</li>
+<li>Voices: AI text-to-speech.</li>
+<li>Real quotes are from the sources listed on the sources page. Lt. Amanda Lee's words are read by the quote voice because her video has a music bed we could not identify.</li>
+<li>Real recordings (U.S. government works, public domain, via DVIDS):</li>
+<li>Jet flyby and show announcer, 2025 MCAS Beaufort Airshow. Video by Lance Cpl. Christian Cutter, U.S. Marine Corps. <a href="https://www.dvidshub.net/video/958629">https://www.dvidshub.net/video/958629</a></li>
+<li>Lt. Ronny Hafeza, 2026 season welcome. Video by Petty Officer 2nd Class Crayton Agnew, U.S. Navy. <a href="https://www.dvidshub.net/video/995328">https://www.dvidshub.net/video/995328</a></li>
+<li>Ground show practice and engine start, Pensacola, 2020. Video by Petty Officer 2nd Class Cody Hendrix, U.S. Navy. <a href="https://www.dvidshub.net/video/745005">https://www.dvidshub.net/video/745005</a></li>
+<li>Blue Angels ride-along, MCAS Cherry Point, 2021. Video by Sgt. Christian Lopez, U.S. Marine Corps (courtesy U.S. Navy Flight Demonstration Squadron). <a href="https://www.dvidshub.net/video/814882">https://www.dvidshub.net/video/814882</a></li>
+<li>Capt. Beau Mabery, Fleet Week San Francisco, 2018. Video by Cpl. Andre Heath, U.S. Marine Corps. <a href="https://www.dvidshub.net/video/631064">https://www.dvidshub.net/video/631064</a></li>
+<li>Sailors and Marines ride in Fat Albert, San Diego, 2015. Video by Ensign Donyelle Davis, U.S. Navy. <a href="https://www.dvidshub.net/video/426577">https://www.dvidshub.net/video/426577</a></li>
+<li>Capt. Katie Higgins interview, MCAS Cherry Point, 2016. Video by Lance Cpl. Trystan Jordan, U.S. Marine Corps. <a href="https://www.dvidshub.net/video/461234">https://www.dvidshub.net/video/461234</a></li>
+<li>The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.</li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>Jets that fly eighteen inches apart, a secret practice spot where only the alligators were watching, and a giant plane that used to take off with rockets. True stories of the U.S. Navy&#x27;s Blue Angels: how the team began in 1946, how a pilot becomes a Blue Angel, and the story of Fat Albert.</p><p><b>Chapters</b></p><ul><li>0:00:00 Welcome</li><li>0:00:29 Prologue</li><li>0:02:22 Act One: The Secret Swamp Team</li><li>0:09:31 Act Two: So You Want to Be a Blue Angel</li><li>0:22:29 Act Three: Fat Albert</li><li>0:29:28 Recap and Real or Made-Up?</li><li>0:31:40 Learn More</li><li>0:33:13 Goodbye</li></ul><p><b>Check it yourself</b></p>
+<p>Every fact in this episode is listed, with its sources, on the episode's sources page: <a href="https://iharriso.github.io/rws-feed-q7x4m2/sources/001-blue-angels.html">https://iharriso.github.io/rws-feed-q7x4m2/sources/001-blue-angels.html</a></p>
+<p>Good places to start:</p>
+<ul>
+<li>Blue Angels official site and FAQ: <a href="https://www.blueangels.navy.mil/">https://www.blueangels.navy.mil/</a></li>
+<li>Naval History and Heritage Command, "Blue Angels": <a href="https://www.history.navy.mil/browse-by-topic/communities/naval-aviation/notable-squadrons/blue-angels.html">https://www.history.navy.mil/browse-by-topic/communities/naval-aviation/notable-squadrons/blue-angels.html</a></li>
+<li>U.S. Navy history blog, "Birth of the Blues" (the alligators story): <a href="https://usnhistory.navylive.dodlive.mil/People/Article-View/article/2687086/birth-of-the-blues">https://usnhistory.navylive.dodlive.mil/People/Article-View/article/2687086/birth-of-the-blues</a></li>
+<li>NAVAIR, the new Fat Albert from the UK: <a href="https://www.navair.navy.mil/news/Blue-Angels-squadron-receives-new-C-130J/Tue-08042020-1506">https://www.navair.navy.mil/news/Blue-Angels-squadron-receives-new-C-130J/Tue-08042020-1506</a></li>
+<li>Snopes, the "Hand of God" picture is digital art: <a href="https://www.snopes.com/fact-check/blue-angels-hand-of-god/">https://www.snopes.com/fact-check/blue-angels-hand-of-god/</a></li>
+<li>Smithsonian, the Blue Angels Hornet on display at the Udvar-Hazy Center: <a href="https://airandspace.si.edu/collection-objects/mcdonnell-douglas-fa-18c-hornet/nasm_A20210113000">https://airandspace.si.edu/collection-objects/mcdonnell-douglas-fa-18c-hornet/nasm_A20210113000</a></li>
+<li>DVIDS, the Blue Angels and Thunderbirds "Super Delta" over Washington, D.C. (June 14, 2026): <a href="https://www.dvidshub.net/video/1010900/thunderbirds-blue-angels-fly-rare-super-delta-formation">https://www.dvidshub.net/video/1010900/thunderbirds-blue-angels-fly-rare-super-delta-formation</a></li>
+</ul>
+<p><b>How sure are we?</b></p>
+<p>No fact is ever 100% certain, but some have much better evidence than others.</p>
+<ul>
+<li><b>Strong evidence (two or more reliable sources):</b> most of this episode. Each claim and its sources are on the sources page linked above.</li>
+<li><b>One source:</b> the clouds clearing just in time at the first show, and the trophy the next day. Both come from one official Navy history article.</li>
+<li><b>Nobody's sure yet:</b></li>
+<li>Who first called the plane "Fat Albert", and when. The Navy's explanation is a 1970s cartoon character, but nobody recorded the moment.</li>
+<li>The exact year the diamond formation started. Sources say 1946 or 1947.</li>
+</ul>
+<p><b>Learn more</b></p>
+<ul>
+<li>Book: *Being a Blue Angel: Every Kid's Guide to the Blue Angels* by Mark I. Sutherland and Amy C. Sutherland</li>
+<li>National Naval Aviation Museum, Pensacola, Florida (free admission; Blue Angels practices are free to watch in season; check the schedule and base-access rules): <a href="https://navalaviationmuseum.org/blueangels/">https://navalaviationmuseum.org/blueangels/</a> . A retired Fat Albert is parked outdoors on the museum's Flight Line; check visitor access before you go.</li>
+<li>Smithsonian's Steven F. Udvar-Hazy Center, Chantilly, Virginia (a Blue Angels F/A-18C Hornet is on display): <a href="https://airandspace.si.edu/udvar-hazy-center">https://airandspace.si.edu/udvar-hazy-center</a></li>
+</ul>
+<p><b>Credits</b></p>
+<ul>
+<li>Music: original theme and music beds composed for *Real Wild Stories*.</li>
+<li>Voices: AI text-to-speech.</li>
+<li>Real quotes are from the sources listed on the sources page. Lt. Amanda Lee's words are read by the quote voice because her video has a music bed we could not identify.</li>
+<li>Real recordings (U.S. government works, public domain, via DVIDS):</li>
+<li>Jet flyby and show announcer, 2025 MCAS Beaufort Airshow. Video by Lance Cpl. Christian Cutter, U.S. Marine Corps. <a href="https://www.dvidshub.net/video/958629">https://www.dvidshub.net/video/958629</a></li>
+<li>Lt. Ronny Hafeza, 2026 season welcome. Video by Petty Officer 2nd Class Crayton Agnew, U.S. Navy. <a href="https://www.dvidshub.net/video/995328">https://www.dvidshub.net/video/995328</a></li>
+<li>Ground show practice and engine start, Pensacola, 2020. Video by Petty Officer 2nd Class Cody Hendrix, U.S. Navy. <a href="https://www.dvidshub.net/video/745005">https://www.dvidshub.net/video/745005</a></li>
+<li>Blue Angels ride-along, MCAS Cherry Point, 2021. Video by Sgt. Christian Lopez, U.S. Marine Corps (courtesy U.S. Navy Flight Demonstration Squadron). <a href="https://www.dvidshub.net/video/814882">https://www.dvidshub.net/video/814882</a></li>
+<li>Capt. Beau Mabery, Fleet Week San Francisco, 2018. Video by Cpl. Andre Heath, U.S. Marine Corps. <a href="https://www.dvidshub.net/video/631064">https://www.dvidshub.net/video/631064</a></li>
+<li>Sailors and Marines ride in Fat Albert, San Diego, 2015. Video by Ensign Donyelle Davis, U.S. Navy. <a href="https://www.dvidshub.net/video/426577">https://www.dvidshub.net/video/426577</a></li>
+<li>Capt. Katie Higgins interview, MCAS Cherry Point, 2016. Video by Lance Cpl. Trystan Jordan, U.S. Marine Corps. <a href="https://www.dvidshub.net/video/461234">https://www.dvidshub.net/video/461234</a></li>
+<li>The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.</li>
+</ul>]]></content:encoded>
+    </item>
   </channel>
 </rss>
