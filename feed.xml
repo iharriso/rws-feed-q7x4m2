@@ -7,7 +7,7 @@
     <atom:link href="https://iharriso.github.io/rws-feed-q7x4m2/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A family podcast of real stories for curious kids. Each week we pick one big idea and chase down the most amazing stories about it, told in one big story or three short acts, with real recordings from history whenever they exist. We&#x27;ll guess, we&#x27;ll wonder, and we&#x27;ll find out what people know so far. Sources for every episode are in the show notes, so you can check for yourself.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:42:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:22:55 +0000</lastBuildDate>
     <image><url>https://iharriso.github.io/rws-feed-q7x4m2/cover.jpg</url><title>Real Wild Stories</title><link>https://iharriso.github.io/rws-feed-q7x4m2/</link></image>
     <itunes:image href="https://iharriso.github.io/rws-feed-q7x4m2/cover.jpg"/>
     <itunes:author>Real Wild Stories</itunes:author>
@@ -18,12 +18,136 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Snake Superpowers</title>
+      <itunes:title>Snake Superpowers</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">real-wild-stories-002</guid>
+      <pubDate>Tue, 22 Dec 2026 08:01:00 +0000</pubDate>
+      <enclosure url="https://iharriso.github.io/rws-feed-q7x4m2/audio/real-wild-stories-002-snake-superpowers.mp3" length="30325038" type="audio/mpeg"/>
+      <itunes:duration>1866</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:summary>A snake that eats rattlesnakes, a snake whose tail pretends to be its head, and a snake that eats poisonous newts for dinner. Three true stories about real snake superpowers, plus where each snake lives, how you might meet one, and how often people really see them.</itunes:summary>
+      <description><![CDATA[<p>A snake that eats rattlesnakes, a snake whose tail pretends to be its head, and a snake that eats poisonous newts for dinner. Three true stories about real snake superpowers, plus where each snake lives, how you might meet one, and how often people really see them.</p><p><b>Chapters</b></p><ul><li>0:00:00 Welcome</li><li>0:00:29 Prologue</li><li>0:02:12 Act One: The Rattlesnake Eater</li><li>0:10:32 Act Two: The Snake With Two Heads (Sort Of)</li><li>0:18:24 Act Three: The Poison Eater</li><li>0:27:05 Recap and Real or Made-Up?</li><li>0:29:12 Learn More</li><li>0:30:34 Goodbye</li></ul><p><b>Stay safe around snakes</b></p>
+<p>See a snake? <b>Stop. Step back. Tell a grown-up.</b> Never touch a wild snake or a newt, and never reach under rocks, logs or boards.</p>
+<p>For grown-ups: if a rattlesnake bites someone, call 911 and get to a hospital. Keep the person calm and still. No cutting, no sucking, no ice, no tight band. California Poison Control: (800) 222-1222. Rattlesnake bites are uncommon, but California had more than usual in the spring of 2026 (NPR: <a href="https://www.vpm.org/npr-news/2026-04-27/why-rattlesnake-bites-are-on-the-rise-in-california/">https://www.vpm.org/npr-news/2026-04-27/why-rattlesnake-bites-are-on-the-rise-in-california/</a> ). More from the state wildlife agency: <a href="https://wildlife.ca.gov/Conservation/Reptiles/Rattlesnake">https://wildlife.ca.gov/Conservation/Reptiles/Rattlesnake</a></p>
+<p><b>Snake Spotter: where they live and how often people see them</b></p>
+<ul>
+<li><b>California kingsnake:</b> most of California and some nearby states. Often seen: third on the nature app iNaturalist's list of snakes reported in California.</li>
+<li><b>Rattlesnakes:</b> most of California. One kind, the western rattlesnake, is second on that list, but parks say the chance of meeting one is fairly low.</li>
+<li><b>Rubber boa:</b> forests and coast of northern and central California, up into Canada. Not super rare in the right places, but rarely noticed.</li>
+<li><b>Garter snakes:</b> across most of North America, and often seen near water. The ones that eat poisonous newts live only in some places out west.</li>
+</ul>
+<p>These numbers show what people report, not how many snakes there are. Nobody has a good count of most wild snakes. iNaturalist counts were checked on December 22, 2026.</p>
+<p><b>Check it yourself</b></p>
+<p>Every fact in this episode is listed, with its sources, on the episode's sources page: <a href="https://iharriso.github.io/rws-feed-q7x4m2/sources/002-snake-superpowers.html">https://iharriso.github.io/rws-feed-q7x4m2/sources/002-snake-superpowers.html</a></p>
+<p>Good places to start:</p>
+<ul>
+<li>California Department of Fish and Wildlife, the kingsnake: <a href="https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2767">https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2767</a></li>
+<li>National Geographic, the kingsnake squeeze test: <a href="https://www.nationalgeographic.com/animals/article/snakes-constrictors-kill-predators-muscles">https://www.nationalgeographic.com/animals/article/snakes-constrictors-kill-predators-muscles</a></li>
+<li>California Department of Fish and Wildlife, the rubber boa: <a href="https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2739">https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2739</a></li>
+<li>Rubberboas.com, the fifty-year-old rubber boa: <a href="https://rubberboas.com/Content/about.html">https://rubberboas.com/Content/about.html</a></li>
+<li>Edmund D. Brodie III's own story of the newts and the snakes: <a href="https://nescent.org/media/NABT2010/pdf/Brodie.pdf">https://nescent.org/media/NABT2010/pdf/Brodie.pdf</a></li>
+<li>Yosemite National Park, reptiles: <a href="https://www.nps.gov/yose/learn/nature/reptiles.htm">https://www.nps.gov/yose/learn/nature/reptiles.htm</a></li>
+<li>East Bay Regional Park District, the road that closes for newts: <a href="https://ebparks.org/about-us/whats-new/news/annual-south-park-drive-closure-newt-migration">https://ebparks.org/about-us/whats-new/news/annual-south-park-drive-closure-newt-migration</a></li>
+</ul>
+<p><b>How sure are we?</b></p>
+<p>No fact is ever 100% certain, but some have much better evidence than others.</p>
+<ul>
+<li><b>Strong evidence (two or more reliable sources):</b> most of this episode. Each claim and its sources are on the sources page linked above.</li>
+<li><b>One source:</b></li>
+<li>The squeeze test, which is one study reported in several places.</li>
+<li>The fifty-year-old rubber boa. Her age is Richard Hoyer's estimate, from how fast wild boas grow, and we found no one else who has confirmed it.</li>
+<li>The newt story, the buckets and the snake racetrack, as told by Edmund Brodie's son, who is also a snake scientist.</li>
+<li><b>Nobody's sure yet:</b></li>
+<li>The three hunters and the newt in the coffee pot. It's a legend, and we found no record that it happened.</li>
+<li>Who makes most of the scars on rubber boas' tails: mother mice or hungry animals.</li>
+<li>Where newts get their poison. A 2020 study found germs on their skin that can make it: <a href="https://elifesciences.org/articles/53898">https://elifesciences.org/articles/53898</a></li>
+<li>Exactly how a kingsnake's blood fights venom.</li>
+<li>How much the snakes pushed the newts to become more poisonous. Newer studies suggest it's only part of the story.</li>
+</ul>
+<p><b>Learn more</b></p>
+<ul>
+<li>Book: *You Are a Garter Snake!* by Laurie Ann Thompson, illustrated by Jay Fleck: <a href="https://www.penguinrandomhouse.com/books/isbn/9780593529782">https://www.penguinrandomhouse.com/books/isbn/9780593529782</a></li>
+<li>Book: *Snakes* (new and updated) by Gail Gibbons</li>
+<li>Lindsay Wildlife Experience, Walnut Creek, California: <a href="https://lindsaywildlife.org/animal-ambassador">https://lindsaywildlife.org/animal-ambassador</a> . Check before you go, because the animals on show can change.</li>
+</ul>
+<p><b>Credits</b></p>
+<ul>
+<li>Music: original theme and music beds composed for *Real Wild Stories*.</li>
+<li>Voices: AI text-to-speech.</li>
+<li>Real quotes are from the sources listed on the sources page, read by our quote voices.</li>
+<li>Real recordings (trimmed, converted to mono, and volume adjusted):</li>
+<li>Rattlesnake recording by the U.S. Fish and Wildlife Service, via Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg).">https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg).</a> Public domain.</li>
+<li>Video by Sterling White, Bureau of Land Management California (<a href="https://www.flickr.com/photos/blmcalifornia/30173857052).">https://www.flickr.com/photos/blmcalifornia/30173857052).</a> Public domain.</li>
+<li>Video by Cynthia McIntyre, Fort Hunter Liggett Public Affairs Office, via DVIDS (<a href="https://www.dvidshub.net/video/784398/learning-capture-and-relocate-rattlesnakes-fort-hunter-liggett).">https://www.dvidshub.net/video/784398/learning-capture-and-relocate-rattlesnakes-fort-hunter-liggett).</a> Public domain.</li>
+<li>Bullsnake hiss, recorded by ayden (aydenburd) on iNaturalist, CC BY (<a href="https://www.inaturalist.org/observations/360761247).">https://www.inaturalist.org/observations/360761247).</a> License: <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></li>
+<li>The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.</li>
+</ul>]]></description>
+      <content:encoded><![CDATA[<p>A snake that eats rattlesnakes, a snake whose tail pretends to be its head, and a snake that eats poisonous newts for dinner. Three true stories about real snake superpowers, plus where each snake lives, how you might meet one, and how often people really see them.</p><p><b>Chapters</b></p><ul><li>0:00:00 Welcome</li><li>0:00:29 Prologue</li><li>0:02:12 Act One: The Rattlesnake Eater</li><li>0:10:32 Act Two: The Snake With Two Heads (Sort Of)</li><li>0:18:24 Act Three: The Poison Eater</li><li>0:27:05 Recap and Real or Made-Up?</li><li>0:29:12 Learn More</li><li>0:30:34 Goodbye</li></ul><p><b>Stay safe around snakes</b></p>
+<p>See a snake? <b>Stop. Step back. Tell a grown-up.</b> Never touch a wild snake or a newt, and never reach under rocks, logs or boards.</p>
+<p>For grown-ups: if a rattlesnake bites someone, call 911 and get to a hospital. Keep the person calm and still. No cutting, no sucking, no ice, no tight band. California Poison Control: (800) 222-1222. Rattlesnake bites are uncommon, but California had more than usual in the spring of 2026 (NPR: <a href="https://www.vpm.org/npr-news/2026-04-27/why-rattlesnake-bites-are-on-the-rise-in-california/">https://www.vpm.org/npr-news/2026-04-27/why-rattlesnake-bites-are-on-the-rise-in-california/</a> ). More from the state wildlife agency: <a href="https://wildlife.ca.gov/Conservation/Reptiles/Rattlesnake">https://wildlife.ca.gov/Conservation/Reptiles/Rattlesnake</a></p>
+<p><b>Snake Spotter: where they live and how often people see them</b></p>
+<ul>
+<li><b>California kingsnake:</b> most of California and some nearby states. Often seen: third on the nature app iNaturalist's list of snakes reported in California.</li>
+<li><b>Rattlesnakes:</b> most of California. One kind, the western rattlesnake, is second on that list, but parks say the chance of meeting one is fairly low.</li>
+<li><b>Rubber boa:</b> forests and coast of northern and central California, up into Canada. Not super rare in the right places, but rarely noticed.</li>
+<li><b>Garter snakes:</b> across most of North America, and often seen near water. The ones that eat poisonous newts live only in some places out west.</li>
+</ul>
+<p>These numbers show what people report, not how many snakes there are. Nobody has a good count of most wild snakes. iNaturalist counts were checked on December 22, 2026.</p>
+<p><b>Check it yourself</b></p>
+<p>Every fact in this episode is listed, with its sources, on the episode's sources page: <a href="https://iharriso.github.io/rws-feed-q7x4m2/sources/002-snake-superpowers.html">https://iharriso.github.io/rws-feed-q7x4m2/sources/002-snake-superpowers.html</a></p>
+<p>Good places to start:</p>
+<ul>
+<li>California Department of Fish and Wildlife, the kingsnake: <a href="https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2767">https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2767</a></li>
+<li>National Geographic, the kingsnake squeeze test: <a href="https://www.nationalgeographic.com/animals/article/snakes-constrictors-kill-predators-muscles">https://www.nationalgeographic.com/animals/article/snakes-constrictors-kill-predators-muscles</a></li>
+<li>California Department of Fish and Wildlife, the rubber boa: <a href="https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2739">https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=2739</a></li>
+<li>Rubberboas.com, the fifty-year-old rubber boa: <a href="https://rubberboas.com/Content/about.html">https://rubberboas.com/Content/about.html</a></li>
+<li>Edmund D. Brodie III's own story of the newts and the snakes: <a href="https://nescent.org/media/NABT2010/pdf/Brodie.pdf">https://nescent.org/media/NABT2010/pdf/Brodie.pdf</a></li>
+<li>Yosemite National Park, reptiles: <a href="https://www.nps.gov/yose/learn/nature/reptiles.htm">https://www.nps.gov/yose/learn/nature/reptiles.htm</a></li>
+<li>East Bay Regional Park District, the road that closes for newts: <a href="https://ebparks.org/about-us/whats-new/news/annual-south-park-drive-closure-newt-migration">https://ebparks.org/about-us/whats-new/news/annual-south-park-drive-closure-newt-migration</a></li>
+</ul>
+<p><b>How sure are we?</b></p>
+<p>No fact is ever 100% certain, but some have much better evidence than others.</p>
+<ul>
+<li><b>Strong evidence (two or more reliable sources):</b> most of this episode. Each claim and its sources are on the sources page linked above.</li>
+<li><b>One source:</b></li>
+<li>The squeeze test, which is one study reported in several places.</li>
+<li>The fifty-year-old rubber boa. Her age is Richard Hoyer's estimate, from how fast wild boas grow, and we found no one else who has confirmed it.</li>
+<li>The newt story, the buckets and the snake racetrack, as told by Edmund Brodie's son, who is also a snake scientist.</li>
+<li><b>Nobody's sure yet:</b></li>
+<li>The three hunters and the newt in the coffee pot. It's a legend, and we found no record that it happened.</li>
+<li>Who makes most of the scars on rubber boas' tails: mother mice or hungry animals.</li>
+<li>Where newts get their poison. A 2020 study found germs on their skin that can make it: <a href="https://elifesciences.org/articles/53898">https://elifesciences.org/articles/53898</a></li>
+<li>Exactly how a kingsnake's blood fights venom.</li>
+<li>How much the snakes pushed the newts to become more poisonous. Newer studies suggest it's only part of the story.</li>
+</ul>
+<p><b>Learn more</b></p>
+<ul>
+<li>Book: *You Are a Garter Snake!* by Laurie Ann Thompson, illustrated by Jay Fleck: <a href="https://www.penguinrandomhouse.com/books/isbn/9780593529782">https://www.penguinrandomhouse.com/books/isbn/9780593529782</a></li>
+<li>Book: *Snakes* (new and updated) by Gail Gibbons</li>
+<li>Lindsay Wildlife Experience, Walnut Creek, California: <a href="https://lindsaywildlife.org/animal-ambassador">https://lindsaywildlife.org/animal-ambassador</a> . Check before you go, because the animals on show can change.</li>
+</ul>
+<p><b>Credits</b></p>
+<ul>
+<li>Music: original theme and music beds composed for *Real Wild Stories*.</li>
+<li>Voices: AI text-to-speech.</li>
+<li>Real quotes are from the sources listed on the sources page, read by our quote voices.</li>
+<li>Real recordings (trimmed, converted to mono, and volume adjusted):</li>
+<li>Rattlesnake recording by the U.S. Fish and Wildlife Service, via Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg).">https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg).</a> Public domain.</li>
+<li>Video by Sterling White, Bureau of Land Management California (<a href="https://www.flickr.com/photos/blmcalifornia/30173857052).">https://www.flickr.com/photos/blmcalifornia/30173857052).</a> Public domain.</li>
+<li>Video by Cynthia McIntyre, Fort Hunter Liggett Public Affairs Office, via DVIDS (<a href="https://www.dvidshub.net/video/784398/learning-capture-and-relocate-rattlesnakes-fort-hunter-liggett).">https://www.dvidshub.net/video/784398/learning-capture-and-relocate-rattlesnakes-fort-hunter-liggett).</a> Public domain.</li>
+<li>Bullsnake hiss, recorded by ayden (aydenburd) on iNaturalist, CC BY (<a href="https://www.inaturalist.org/observations/360761247).">https://www.inaturalist.org/observations/360761247).</a> License: <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></li>
+<li>The appearance of U.S. Department of Defense visual information does not imply or constitute DoD endorsement.</li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
       <title>The Blue Angels</title>
       <itunes:title>The Blue Angels</itunes:title>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <guid isPermaLink="false">real-wild-stories-001</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
       <enclosure url="https://iharriso.github.io/rws-feed-q7x4m2/audio/real-wild-stories-001-blue-angels.mp3" length="32862104" type="audio/mpeg"/>
       <itunes:duration>2025</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
